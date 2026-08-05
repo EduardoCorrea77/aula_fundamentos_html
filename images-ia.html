@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Galeria de Carros</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:linear-gradient(180deg,#0f0f0f,#1d1d1d,#000);
+    color:white;
+    padding:30px;
+}
+
+.container{
+    max-width:1300px;
+    margin:auto;
+}
+
+h1{
+    text-align:center;
+    font-size:3rem;
+    margin-bottom:30px;
+    color:#fff;
+    text-shadow:0 0 15px #7b2cbf;
+}
+
+.img-destaque{
+    width:100%;
+    height:600px;
+    object-fit:cover;
+    border-radius:20px;
+    border:3px solid #7b2cbf;
+    box-shadow:0 0 30px rgba(123,44,191,.6);
+    transition:.5s;
+}
+
+.img-destaque:hover{
+    transform:scale(1.02);
+}
+
+.galeria{
+    display:flex;
+    gap:20px;
+    margin-top:30px;
+    justify-content:center;
+    flex-wrap:wrap;
+}
+
+.galeria img{
+    width:31%;
+    min-width:250px;
+    height:250px;
+    object-fit:cover;
+    border-radius:20px;
+    border:3px solid #7b2cbf;
+    cursor:pointer;
+    transition:.4s;
+    box-shadow:0 10px 20px rgba(0,0,0,.6);
+}
+
+.galeria img:hover{
+    transform:translateY(-10px) scale(1.05);
+    box-shadow:0 0 25px #7b2cbf;
+}
+
+footer{
+    text-align:center;
+    margin-top:40px;
+    color:#bbb;
+    font-size:18px;
+}
+
+@media(max-width:768px){
+
+    .img-destaque{
+        height:300px;
+    }
+
+    .galeria img{
+        width:100%;
+    }
+
+    h1{
+        font-size:2rem;
+    }
+
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>🏎️ Galeria de Supercarros</h1>
+
+    <img class="img-destaque" src="f1.webp" alt="Toyota Supra">
+
+    <div class="galeria">
+        <img src="f2.webp" alt="Porsche Cayman">
+        <img src="f3.jpg" alt="Toyota GT86">
+        <img src="f4.jpg" alt="McLaren Senna">
+    </div>
+
+    <footer>
+        Toyota Supra • Porsche Cayman • Toyota GT86 • McLaren Senna
+    </footer>
+
+</div>
+
+</body>
+</html>
